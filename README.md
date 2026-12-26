@@ -8,7 +8,7 @@ recomendações e temporadas de animes.
 > Projeto em alpha, com beta previsto para 01/02/2027.
 > O código-fonte é privado. Este repositório apresenta o projeto.
 
-![Página inicial](principal.jpg)
+![Página inicial](principal.png)
 
 ## O que o site faz
 
